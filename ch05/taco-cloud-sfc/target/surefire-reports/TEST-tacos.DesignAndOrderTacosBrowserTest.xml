@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="tacos.DesignAndOrderTacosBrowserTest" time="0.013" tests="3" errors="0" skipped="3" failures="0" flakes="0">
+  <properties/>
+  <testcase name="testDesignATacoPage_InvalidOrderInfo" classname="tacos.DesignAndOrderTacosBrowserTest" time="0.0">
+    <skipped message="TODO: Fix this to deal with security stuffs"/>
+  </testcase>
+  <testcase name="testDesignATacoPage_HappyPath" classname="tacos.DesignAndOrderTacosBrowserTest" time="0.0">
+    <skipped message="TODO: Fix this to deal with security stuffs"/>
+  </testcase>
+  <testcase name="testDesignATacoPage_EmptyOrderInfo" classname="tacos.DesignAndOrderTacosBrowserTest" time="0.0">
+    <skipped message="TODO: Fix this to deal with security stuffs"/>
+  </testcase>
+</testsuite>
